@@ -1,0 +1,31 @@
+judged_day=2026-03-01T00:00:00Z
+  job_success 정상  failed=0
+  row_count 이상  daily_rows=0
+  last_sample_time 이상  last_sample=null
+  watermark 정상  collected_end=1772423880 aggregated_end=1772420400
+  source_reconciliation 정상  match
+  expected_count 정상  match
+  expected_count_tolerant 정상  match
+  source_uniqueness 정상  unique
+  truth Truth[sourceRows=0, dailyRows=0, runningMin=0, srcGapBoundary=0, srcGapMid=0, pipelineLoss=0, usageSumDaily=0.0, usageSumTruth=0.0, maxTenantMinuteError=0, maxTenantSumErrorPct=0.0]
+judged_day=2026-03-02T00:00:00Z
+  job_success 정상  failed=0
+  row_count 이상  daily_rows=0
+  last_sample_time 이상  last_sample=null
+  watermark 정상  collected_end=1772510280 aggregated_end=1772506800
+  source_reconciliation 정상  match
+  expected_count 정상  match
+  expected_count_tolerant 정상  match
+  source_uniqueness 정상  unique
+  truth Truth[sourceRows=0, dailyRows=0, runningMin=0, srcGapBoundary=0, srcGapMid=0, pipelineLoss=0, usageSumDaily=0.0, usageSumTruth=0.0, maxTenantMinuteError=0, maxTenantSumErrorPct=0.0]
+judged_day=2026-03-03T00:00:00Z
+  job_success 정상  failed=0
+  row_count 이상  daily_rows=0
+  last_sample_time 이상  last_sample=null
+  watermark 정상  collected_end=1772596680 aggregated_end=1772593200
+  source_reconciliation 정상  match
+  expected_count 정상  match
+  expected_count_tolerant 정상  match
+  source_uniqueness 정상  unique
+  truth Truth[sourceRows=0, dailyRows=0, runningMin=0, srcGapBoundary=0, srcGapMid=0, pipelineLoss=0, usageSumDaily=0.0, usageSumTruth=0.0, maxTenantMinuteError=0, maxTenantSumErrorPct=0.0]
+jobs [{job=collect, status=OK, n=305}, {job=daily, status=OK, n=4}, {job=interval, status=OK, n=77}]

@@ -1,0 +1,31 @@
+judged_day=2026-03-01T00:00:00Z
+  job_success 정상  failed=0
+  row_count 정상  daily_rows=8
+  last_sample_time 정상  last_sample=1772423880
+  watermark 정상  collected_end=1772423880 aggregated_end=1772420400
+  source_reconciliation 정상  match
+  expected_count 이상  job-00-6de20:expected>=200/daily=196 job-01-de16c:expected>=288/daily=282 job-02-aa0be:expected>=263/daily=257 job-03-27c26:expected>=212/daily=208 job-04-4ba67:expected>=170/daily=166 job-05-26dae:expected>=250/daily=244 job-06-482b1:expected>=325/daily=319
+  expected_count_tolerant 정상  match
+  source_uniqueness 정상  unique
+  truth Truth[sourceRows=3112, dailyRows=3112, runningMin=3148, srcGapBoundary=36, srcGapMid=0, pipelineLoss=0, usageSumDaily=155660.0, usageSumTruth=155660.0, maxTenantMinuteError=0, maxTenantSumErrorPct=0.0]
+judged_day=2026-03-02T00:00:00Z
+  job_success 정상  failed=0
+  row_count 정상  daily_rows=8
+  last_sample_time 정상  last_sample=1772510280
+  watermark 정상  collected_end=1772510280 aggregated_end=1772506800
+  source_reconciliation 정상  match
+  expected_count 이상  job-00-6de20:expected>=226/daily=222 job-01-de16c:expected>=191/daily=185 job-02-aa0be:expected>=183/daily=179 job-03-27c26:expected>=319/daily=313 job-04-4ba67:expected>=175/daily=171 job-05-26dae:expected>=289/daily=283 job-06-482b1:expected>=172/daily=168
+  expected_count_tolerant 정상  match
+  source_uniqueness 정상  unique
+  truth Truth[sourceRows=2961, dailyRows=2961, runningMin=2995, srcGapBoundary=34, srcGapMid=0, pipelineLoss=0, usageSumDaily=147840.0, usageSumTruth=147840.0, maxTenantMinuteError=0, maxTenantSumErrorPct=0.0]
+judged_day=2026-03-03T00:00:00Z
+  job_success 정상  failed=0
+  row_count 정상  daily_rows=8
+  last_sample_time 정상  last_sample=1772596680
+  watermark 정상  collected_end=1772596680 aggregated_end=1772593200
+  source_reconciliation 정상  match
+  expected_count 이상  job-00-6de20:expected>=321/daily=315 job-01-de16c:expected>=219/daily=215 job-02-aa0be:expected>=254/daily=248 job-03-27c26:expected>=286/daily=282 job-04-4ba67:expected>=193/daily=189 job-05-26dae:expected>=243/daily=239 job-06-482b1:expected>=131/daily=127
+  expected_count_tolerant 정상  match
+  source_uniqueness 정상  unique
+  truth Truth[sourceRows=3055, dailyRows=3055, runningMin=3087, srcGapBoundary=32, srcGapMid=0, pipelineLoss=0, usageSumDaily=152773.0, usageSumTruth=152773.0, maxTenantMinuteError=0, maxTenantSumErrorPct=0.0]
+jobs [{job=collect, status=OK, n=305}, {job=daily, status=OK, n=4}, {job=interval, status=OK, n=77}]

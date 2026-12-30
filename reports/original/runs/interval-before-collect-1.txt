@@ -1,0 +1,31 @@
+judged_day=2026-03-01T00:00:00Z
+  job_success 정상  failed=0
+  row_count 정상  daily_rows=8
+  last_sample_time 정상  last_sample=1772423880
+  watermark 정상  collected_end=1772423880 aggregated_end=1772420400
+  source_reconciliation 정상  match
+  expected_count 이상  job-00-6de20:expected>=335/daily=329 job-01-de16c:expected>=207/daily=203 job-02-aa0be:expected>=182/daily=178 job-03-27c26:expected>=209/daily=205 job-04-4ba67:expected>=360/daily=354 job-05-26dae:expected>=181/daily=177 job-06-482b1:expected>=196/daily=192
+  expected_count_tolerant 정상  match
+  source_uniqueness 정상  unique
+  truth Truth[sourceRows=3078, dailyRows=3078, runningMin=3110, srcGapBoundary=32, srcGapMid=0, pipelineLoss=0, usageSumDaily=153784.0, usageSumTruth=153784.0, maxTenantMinuteError=0, maxTenantSumErrorPct=0.0]
+judged_day=2026-03-02T00:00:00Z
+  job_success 정상  failed=0
+  row_count 정상  daily_rows=8
+  last_sample_time 정상  last_sample=1772510280
+  watermark 정상  collected_end=1772510280 aggregated_end=1772506800
+  source_reconciliation 정상  match
+  expected_count 이상  job-00-6de20:expected>=196/daily=192 job-01-de16c:expected>=212/daily=208 job-02-aa0be:expected>=254/daily=250 job-03-27c26:expected>=199/daily=193 job-04-4ba67:expected>=281/daily=275 job-05-26dae:expected>=242/daily=236 job-06-482b1:expected>=292/daily=286
+  expected_count_tolerant 정상  match
+  source_uniqueness 정상  unique
+  truth Truth[sourceRows=3080, dailyRows=3080, runningMin=3116, srcGapBoundary=36, srcGapMid=0, pipelineLoss=0, usageSumDaily=154182.0, usageSumTruth=154182.0, maxTenantMinuteError=0, maxTenantSumErrorPct=0.0]
+judged_day=2026-03-03T00:00:00Z
+  job_success 정상  failed=0
+  row_count 정상  daily_rows=8
+  last_sample_time 정상  last_sample=1772596680
+  watermark 정상  collected_end=1772596680 aggregated_end=1772593200
+  source_reconciliation 이상  job-03-27c26:src=351/daily=335 job-07-b7d5b:src=1440/daily=1424
+  expected_count 이상  job-00-6de20:expected>=295/daily=289 job-01-de16c:expected>=345/daily=339 job-02-aa0be:expected>=178/daily=174 job-03-27c26:expected>=357/daily=335 job-04-4ba67:expected>=211/daily=207 job-05-26dae:expected>=230/daily=226 job-06-482b1:expected>=219/daily=213 job-07-b7d5b:expected>=1440/daily=1424
+  expected_count_tolerant 이상  job-03-27c26:expected>=351/daily=335 job-07-b7d5b:expected>=1438/daily=1424
+  source_uniqueness 정상  unique
+  truth Truth[sourceRows=3239, dailyRows=3207, runningMin=3275, srcGapBoundary=36, srcGapMid=0, pipelineLoss=32, usageSumDaily=160876.0, usageSumTruth=162461.0, maxTenantMinuteError=32, maxTenantSumErrorPct=1.7672769440046383]
+jobs [{job=collect, status=OK, n=301}, {job=daily, status=OK, n=4}, {job=interval, status=OK, n=76}]
