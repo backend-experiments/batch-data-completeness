@@ -1,0 +1,14 @@
+spring:
+  main:
+    web-application-type: none
+    banner-mode: off
+  datasource:
+    url: jdbc:mysql://localhost:3307/metering?rewriteBatchedStatements=true
+    username: lab
+    password: lab
+logging:
+  level:
+    root: warn
+    lab: info
+lab:
+  prometheus-url: http://localhost:9091
